@@ -69,8 +69,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/asulwer/rquickshare.git
-        tag: v1.26.362.16
-        commit: e71d1060c4498a9e4ce5aefb25b849d11af61942
+        tag: v1.26.363.17
+        commit: 8df1579c140a1398762ef6db03e6299e7696166a
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
